@@ -1,9 +1,9 @@
-# Drip market or DRIP
+# DRIP
 
-dated December 2022 and was improved in 2025. the idea was to create a site with a responsive layout - navigation panel at the top, content in the center and footer at the bottom.
+DRIP Market is a responsive website with reviews of online stores. Browse ratings and notes on product selection, delivery, and customer service, and learn about the site's approach to evaluating online shopping experiences.
 
-site uses icons from fontawesome to live itself a little bit. also site contains media queries to output itself correctly on devices' screens with different width.
+The site includes home, reviews, and contact pages, a mobile-friendly navigation menu, and a switchable light and dark theme.
 
-DRIP can be viewed in detail here: https://trenter39.github.io/drip/
+The site is published on GitHub Pages at [trenter39.github.io/drip](https://trenter39.github.io/drip/).
 
 ![DRIP preview](./preview.png)
